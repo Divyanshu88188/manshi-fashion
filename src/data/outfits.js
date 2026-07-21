@@ -1,0 +1,58 @@
+const outfits = [
+  {
+    id: 1,
+    title: "Casual Look",
+    category: "Casual",
+    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500",
+    isNew: true,
+    height: 350,
+    price: 999,
+  },
+  {
+    id: 2,
+    title: "Street Style",
+    category: "Casual",
+    image: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500",
+    isNew: false,
+    height: 500,
+    price: 1299,
+  },
+  {
+    id: 3,
+    title: "Party Wear",
+    category: "Party",
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500",
+    isNew: true,
+    height: 420,
+    price: 1599,
+  },
+  {
+    id: 4,
+    title: "Summer Outfit",
+    category: "Summer",
+    image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500",
+    isNew: false,
+    height: 600,
+    price: 899,
+  },
+  {
+    id: 5,
+    title: "Winter Fashion",
+    category: "Winter",
+    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500",
+    isNew: true,
+    height: 450,
+    price: 1999,
+  },
+  {
+    id: 6,
+    title: "Office Wear",
+    category: "Office",
+    image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500",
+    isNew: false,
+    height: 380,
+    price: 1499,
+  },
+];
+
+export default outfits;
